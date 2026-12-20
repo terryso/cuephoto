@@ -2,7 +2,4 @@ blank_issues_enabled: true
 contact_links:
   - name: CuePhoto Support
     url: https://cuephoto.terryso.dev/support
-    about: Read answers to common questions.
-  - name: Email support
-    url: https://cuephoto.terryso.dev/support
-    about: Contact oxtiger@gmail.com privately; the address is listed on the Support page.
+    about: Read answers to common questions, or find the support email (oxtiger@gmail.com) for private contact.
