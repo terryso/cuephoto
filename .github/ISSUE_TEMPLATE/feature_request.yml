@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest a change to CuePhoto.
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Please omit personal details, private photos, and API keys.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task and what makes it difficult today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How would you like CuePhoto to work?
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How do you handle this today?
