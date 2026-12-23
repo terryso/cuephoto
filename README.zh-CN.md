@@ -38,6 +38,12 @@
 
 没有按周订阅，也没有广告。
 
+## 上线活动
+
+2027 年 1 月 1 日前，兑换码 **CUEPHOTO3M** 可以免费兑换 3 个月有迹 Pro（年付方案）。活动结束后方案到期，不会自动续费，也不会扣费。仅限未订阅过的 Apple ID，每个 Apple ID 可兑换一次。
+
+[一键兑换](https://apps.apple.com/redeem?ctx=offercodes&id=6849714029&code=CUEPHOTO3M)，或在 App 内点「升级 Pro」→「兑换优惠码」输入 CUEPHOTO3M（大写）。这个码不能填在 App Store 的「兑换充值卡或代码」里。
+
 ## 相关链接
 
 [官网](https://cuephoto.terryso.dev/) · [使用帮助](https://cuephoto.terryso.dev/support) · [隐私政策](https://cuephoto.terryso.dev/privacy) · [使用条款](https://cuephoto.terryso.dev/terms) · [更新日志](CHANGELOG.md)
