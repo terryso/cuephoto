@@ -6,7 +6,7 @@
 
 端侧 AI 将可搜索的关键词直接写入系统相册的照片元数据。无需上传云端，也没有按周订阅。
 
-[已在 App Store 上架](https://apps.apple.com/app/id6849714029) · 需要 iOS 27 或更高版本。
+[已在 App Store 上架（美区）](https://apps.apple.com/us/app/cuephoto-ai-photo-tags/id6849714029) · 需要 iOS 27 或更高版本。
 
 | AI 标注 | 标签词云 |
 |:---:|:---:|
