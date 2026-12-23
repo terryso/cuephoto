@@ -6,7 +6,7 @@ English · [简体中文](README.zh-CN.md)
 
 On-device AI writes searchable keywords straight into your Apple Photos metadata. No cloud upload. No weekly subscription.
 
-[Coming soon on the App Store](https://cuephoto.terryso.dev/) · Requires iOS 27 or later.
+[Download on the App Store](https://apps.apple.com/app/id6849714029) · Requires iOS 27 or later.
 
 | AI tagging | Word cloud |
 |:---:|:---:|
