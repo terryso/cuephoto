@@ -42,9 +42,9 @@ No weekly subscription. No ads.
 
 ## Launch offer
 
-Through January 1, 2027, the code **CUEPHOTO3M** redeems 3 months of CuePhoto Pro on the yearly plan for free. When the offer ends, the plan expires — it does not auto-renew and nothing is charged. New subscribers only, one redemption per Apple ID.
+Through January 31, 2027, the code **PH3MONTHS** redeems 3 months of CuePhoto Pro on the yearly plan for free. When the offer ends, the plan expires. It does not auto-renew and nothing is charged. New subscribers only, one redemption per Apple ID.
 
-[Redeem the code](https://apps.apple.com/redeem?ctx=offercodes&id=6849714029&code=CUEPHOTO3M), or tap Upgrade to Pro → Redeem Offer Code in the app and enter CUEPHOTO3M. The code cannot be entered in the App Store's "Redeem a Gift Card or Code" field.
+[Redeem the code](https://apps.apple.com/redeem?ctx=offercodes&id=6849714029&code=PH3MONTHS), or tap Upgrade to Pro → Redeem Offer Code in the app and enter PH3MONTHS. The code cannot be entered in the App Store's "Redeem a Gift Card or Code" field.
 
 ## Links
 
