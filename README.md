@@ -14,17 +14,19 @@ On-device AI writes searchable keywords straight into your Apple Photos metadata
 
 ## Features
 
-- **Apple Photos search.** Save keywords to a photo’s IPTC/XMP metadata, then type a saved keyword into Search in Apple Photos to find it.
-- **Offline tagging.** Download the vision-language model once. By default, Apple’s MLX runs it entirely on your iPhone, even in airplane mode.
+- **Apple Photos search.** Save keywords to a photo or video’s IPTC/XMP metadata, then type a saved keyword into Search in Apple Photos to find it.
+- **On-device tagging.** On supported devices, CuePhoto uses the vision model built into iOS 27 first. That model needs no download. If it is unavailable, CuePhoto falls back to the local MLX model, which you download once, or to a cloud model with your own API key. Local tagging runs on your iPhone, including in airplane mode.
 - **Word cloud and metadata editor.** Browse tags in a word cloud. Review the suggested keywords and caption before saving, edit them, or remove a keyword with a tap.
-- **Smart Cleanup.** Apple Vision aesthetics scores help flag blurry shots, screenshots, and other photos you may no longer need. You confirm every deletion. Nothing is deleted automatically.
+- **Smart Cleanup.** Apple Vision aesthetics scores help flag blurry shots, screenshots, and other items you may no longer need. You can set the large-video threshold, and you can delete from the word cloud, keyword results, or a photo’s detail view. Each deletion moves items to Recently Deleted after the system confirmation. Nothing is deleted automatically. Cleanup stats show how many items you cleaned and roughly how much space was freed.
+- **iCloud backup.** Tagging records, cleanup stats, and supported settings can back up to your private iCloud, with automatic sync and manual restore. Reinstalling does not lose that work. The backup stores records, not copies of photos or videos.
 
 ## Privacy
 
-Local tagging keeps photos on your iPhone. Both options below are off by default.
+Local tagging keeps photos and videos on your iPhone. Cloud tagging is off by default.
 
-- **Cloud engine.** Only after you configure an OpenAI-compatible endpoint, supply your own API key, and select the cloud engine does CuePhoto send compressed thumbnails of selected photos directly to that endpoint.
+- **Cloud engine.** Only after you configure an OpenAI-compatible endpoint, supply your own API key, select the cloud engine, and grant permission does CuePhoto send media directly to that endpoint. Version 1.2 asks for explicit permission before sending any media.
 - **Place names.** CuePhoto rounds GPS coordinates on your device to roughly 1 km before asking Apple MapKit to look up a place name.
+- **iCloud backup.** Backup uses your private iCloud. It stores tagging records, cleanup stats, and supported settings, not copies of photos or videos.
 
 ## Pricing
 
